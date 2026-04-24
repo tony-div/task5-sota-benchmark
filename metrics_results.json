@@ -1,0 +1,20 @@
+{
+  "our_metrics": {
+    "Model": "Optimized (BoW+ComplementNB)",
+    "Accuracy": 0.8923611111111112,
+    "Precision (Macro)": 0.8707010582010581,
+    "Recall (Macro)": 0.8843116163231288,
+    "F1 (Macro)": 0.8677846844888792,
+    "F1 (Weighted)": 0.8938996474196431,
+    "Cohen Kappa": 0.8089368258859784
+  },
+  "sota_metrics": {
+    "Model": "SOTA (RoBERTa)",
+    "Accuracy": 0.7465277777777778,
+    "Precision (Macro)": 0.6944444444444445,
+    "Recall (Macro)": 0.7039997431946584,
+    "F1 (Macro)": 0.6467202141900937,
+    "F1 (Weighted)": 0.7384315037929495,
+    "Cohen Kappa": 0.5650446871896723
+  }
+}
